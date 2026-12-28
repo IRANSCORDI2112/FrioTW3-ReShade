@@ -1,0 +1,9 @@
+FrioTW3 - preset ReShade de tons frios para The Witcher 3
+
+1. Instale o ReShade (https://reshade.me) no jogo, na versão DirectX 12.
+2. Feche o jogo e copie FrioTW3.ini e a pasta reshade-shaders para:
+   ...\The Witcher 3\bin\x64_dx12
+3. Abra o jogo em DirectX 12, abra o menu do ReShade (normalmente Home) e escolha FrioTW3.ini.
+
+Para remover: apague FrioTW3.ini e reshade-shaders\Shaders\FrioTW3.fx.
+Feito para SDR. Com HDR ligado, as cores saem erradas.
